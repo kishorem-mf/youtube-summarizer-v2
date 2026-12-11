@@ -19,7 +19,9 @@
       "Data assessment",
       "self healing data pipelines",
       "Declerative programming in Data",
-      "AI for Data pipelines testing"
+      "AI for Data pipelines testing",
+      "zero copy",
+      "federated data sharing"
     ],
     "Interoperability": [
       "data interoperability",
@@ -52,7 +54,8 @@
       "apache ossie",
       "implementation",
       "snowflake openflow",
-      "self healing data pipelines"
+      "self healing data pipelines",
+      "sap dremio"
     ],
     "lakehouse": [
       "s3 tables",
@@ -81,7 +84,9 @@
       "redshift",
       "airflow",
       "gcp dataplex",
-      "aws sagemaker"
+      "aws sagemaker",
+      "aws context",
+      "aws glue data catalog"
     ],
     "Databricks": [
       "Databricks one",
@@ -92,14 +97,16 @@
       "bdc",
       "data ingestion",
       "omnigent",
-      "data governance",
       "Databricks genie",
       "Databricks apps",
       "databricks lakebase",
       "databrikcs lakefusion",
-      "build api on databricks data",
       "Databricks Autoloader",
-      "spark declerative pipelines"
+      "spark declerative pipelines",
+      "Databricks AI search",
+      "Databricks rag",
+      "Databricks vector",
+      "unity gateway"
     ],
     "Books": [
       "books money",
@@ -121,20 +128,20 @@
     "AI in Data Engineering": [
       "Data ingestion",
       "Data integration",
-      "Data quality",
       "Observability",
       "Transformations",
-      "ai in mdm master data",
       "agentic data",
       "schema inferene using ai",
       "metadata enrichment using AI",
       "mdm master data using ai",
-      "data pipeline generation using ai"
+      "data pipeline generation using ai",
+      "ontology modelling",
+      "ai in etl",
+      "ai in data quality"
     ],
     "Data Governance": [
       "Governance Framework",
       "Stewardship",
-      "Master Data Management",
       "catalog",
       "ai in data governance",
       "Data operations",
@@ -172,7 +179,8 @@
       "MDM Master datA",
       "MDM",
       "master data management",
-      "mdm master data open source"
+      "mdm master data open source",
+      "ai in mdm"
     ]
   },
   "group_context": {

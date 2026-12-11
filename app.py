@@ -27,6 +27,7 @@ from flask import Flask, render_template, request, redirect, url_for  # noqa: E4
 import search_terms  # noqa: E402
 import summarizer  # noqa: E402
 import storage     # noqa: E402
+import vector_search  # noqa: E402
 
 app = Flask(__name__)
 DEFAULT_MAX = int(os.environ.get("DEFAULT_MAX_RESULTS", "6"))
@@ -128,6 +129,33 @@ def index():
         custom="",
         results=None,
         transcript_result=None,
+    )
+
+
+@app.route("/search/semantic", methods=["GET"])
+def semantic_search():
+    """In-process vector search over stored composite embeddings."""
+    q      = (request.args.get("q") or "").strip()
+    source = (request.args.get("source") or "").strip()
+    try:
+        topn = int(request.args.get("topn") or 20)
+    except ValueError:
+        topn = 20
+    topn = max(1, min(topn, 100))
+
+    results, error, total = [], "", 0
+    if q:
+        try:
+            total = vector_search.count()
+            results = vector_search.search(q, top_n=topn, source_platform=source or None)
+        except Exception as e:
+            error = str(e)
+
+    return render_template(
+        "search_vector.html",
+        active_tab="semantic",
+        query=q, source=source, topn=topn,
+        results=results, error=error, total=total,
     )
 
 
