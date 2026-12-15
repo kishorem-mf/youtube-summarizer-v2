@@ -7,4 +7,6 @@ outputs/
 .DS_Store
 *.msi
 corporate-ca-bundle.pem
-search_terms.json
+
+# Bake-off corpus dump (large, regenerable from DynamoDB)
+experiments/vector_bakeoff/corpus.json
